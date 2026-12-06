@@ -22,7 +22,7 @@ window.PORTFOLIO_DATA = {
   secondaryButton: "Start a Project ↗",
 
   // 3. YOUR PROFILE PHOTO (replace the file but keep the same filename)
-  profilePhoto: "assets/profile.jpg",
+  profilePhoto: "assets/Profile.jpg",
 
   // 4. YOUR EXPERIENCE — use honest numbers
   stats: [
