@@ -230,3 +230,4 @@ window.PORTFOLIO_DATA = {
   const footer = one(".footer-inner > span");
   if (footer) footer.innerHTML = `© <span id="year"></span> ${safe(data.fullName || "Your Name")}. All rights reserved.`;
 })();
+
